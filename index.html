@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rui Yang (杨锐) — Ph.D. Student at HKU</title>
+<meta name="description" content="Rui Yang is a Ph.D. student in Computer Science at The University of Hong Kong (HKU SAIL), researching multimodal AI and visual spatial intelligence.">
+<meta property="og:title" content="Rui Yang">
+<meta property="og:description" content="Ph.D. Student at The University of Hong Kong (HKU SAIL). Research on multimodal AI and visual spatial intelligence.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yangr116.github.io/">
+<link rel="icon" href="images/ruiyang.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<script>
+(() => {
+  const saved = localStorage.getItem('theme');
+  const theme = (saved === 'light' || saved === 'dark')
+    ? saved
+    : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.setAttribute('data-theme', theme);
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#about">Rui Yang</a>
+    <div class="nav-group">
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="/blog/">Blog</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="page-shell">
+  <!-- Subtle spatial perspective frustum motif echoing 3D geometry research -->
+  <svg class="spatial-motif" viewBox="0 0 420 340" fill="none" aria-hidden="true">
+    <g stroke="currentColor" stroke-width="0.9">
+      <path d="M90 48 L356 26 L388 188 L142 224 Z"/>
+      <path d="M168 92 L292 80 L308 158 L194 174 Z"/>
+      <line x1="90" y1="48" x2="168" y2="92"/>
+      <line x1="356" y1="26" x2="292" y2="80"/>
+      <line x1="388" y1="188" x2="308" y2="158"/>
+      <line x1="142" y1="224" x2="194" y2="174"/>
+      <line x1="60" y1="264" x2="404" y2="264" stroke-dasharray="3 5"/>
+      <line x1="232" y1="16" x2="232" y2="308" stroke-dasharray="3 5"/>
+      <circle cx="232" cy="126" r="3" fill="currentColor"/>
+    </g>
+  </svg>
+
+  <main>
+    <!-- Hero / About -->
+    <section id="about" class="hero">
+      <div class="hero-media">
+        <div class="portrait-frame">
+          <img src="images/ruiyang.jpg" alt="Portrait of Rui Yang (杨锐)" width="184" height="196">
+        </div>
+        <div class="portrait-caption">Hong Kong<br>The University of Hong Kong</div>
+      </div>
+
+      <div class="hero-content">
+        <h1 class="hero-title">Rui Yang <span class="name-zh" lang="zh-Hans">杨锐</span></h1>
+
+        <div class="hero-bio">
+          <p>
+            I am a third year PhD student in the <a class="inline-link" href="https://www.cs.hku.hk">Department of Computer Science</a> at
+            <strong>The University of Hong Kong</strong> (AI, Robotics and Visual Computing Group / <a class="inline-link" href="https://sail.ai.hku.hk">HKU SAIL</a>),
+            advised by Prof. <a class="inline-link" href="https://hszhao.github.io">Hengshuang Zhao</a>.
+            Previously, I received my M.S. from <strong>Tsinghua University</strong> (SIGS), advised by Prof. <a class="inline-link" href="https://www.sigs.tsinghua.edu.cn/lx/main.htm">Xiu Li</a>,
+            and my B.E. from North China Electric Power University.
+          </p>
+          <p>
+            My research focuses on <strong>multimodal AI</strong> and <strong>visual spatial intelligence</strong> — building
+            vision-language models that perceive, ground, and reason about the 3D physical world.
+          </p>
+        </div>
+
+        <div class="research-tags" aria-label="Research topics">
+          <span class="tag-chip">Multimodal LLMs</span>
+          <span class="tag-chip">Visual Spatial Intelligence</span>
+        </div>
+
+        <div class="social-links">
+          <a class="social-pill social-pill--primary" href="mailto:rayyang0116@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            <span>Email</span>
+          </a>
+          <a class="social-pill" href="https://scholar.google.com/citations?user=Bi7e6bIAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+            <span>Google Scholar</span>
+          </a>
+          <a class="social-pill" href="https://github.com/Yangr116" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+              <path d="M9 18c-4.51 2-5-2-7-2"/>
+            </svg>
+            <span>GitHub</span>
+          </a>
+          <a class="social-pill" href="/blog/">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 20h9"/>
+              <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+            </svg>
+            <span>Blog</span>
+          </a>
+        </div>
+
+        <div class="email-line">
+          <span>rayyang0116@gmail.com</span>
+          <button id="copy-email" class="email-copy-inline" type="button" data-email="rayyang0116@gmail.com" title="Copy email address">
+            <span class="copy-email-label">Copy</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section id="news" class="content-section">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="section-index">01</span>
+          <h2 class="section-title">News</h2>
+        </div>
+      </div>
+
+      <ul class="news-list">
+        <li class="news-item">
+          <span class="news-date">2026.10</span>
+          <span class="news-text">Released <a class="inline-link" href="https://yangr116.github.io/geoug-project-page/" target="_blank" rel="noopener"><strong>GeoUG</strong></a> — a unified geometric understanding and generation model with RL-trained adaptive interleaved reasoning.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2026.06</span>
+          <span class="news-text"><a class="inline-link" href="https://yangr116.github.io/vst_project/" target="_blank" rel="noopener"><strong>Visual Spatial Tuning (VST)</strong></a> is accepted to <strong>ECCV 2026</strong>.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2025.05</span>
+          <span class="news-text"><a class="inline-link" href="https://arxiv.org/abs/2503.14694" target="_blank" rel="noopener"><strong>HaploVL</strong></a> is accepted to <strong>ICML 2025</strong>.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2024.09</span>
+          <span class="news-text">Started my Ph.D. at <strong>The University of Hong Kong</strong> (HKU SAIL), advised by Prof. Hengshuang Zhao.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="content-section">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="section-index">02</span>
+          <h2 class="section-title">Publications</h2>
+        </div>
+
+        <div class="pub-controls">
+          <span class="section-note">* equal contribution</span>
+          <div class="filter-tabs" role="tablist" aria-label="Filter publications">
+            <button class="filter-tab" type="button" role="tab" aria-selected="true" data-pub-filter="selected">
+              Selected <span class="filter-count">4</span>
+            </button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-pub-filter="all">
+              All <span class="filter-count">16</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pub-list">
+        <!-- 1. GeoUG -->
+        <article class="pub-item" data-category="selected">
+          <div class="pub-venue-col">
+            <span class="venue-badge venue-badge--preprint">arXiv 2026</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2610.36022" target="_blank" rel="noopener">Learning and Reasoning with Geometry: How Generation Helps Spatial Understanding</a>
+            </h3>
+            <p class="pub-authors"><span class="me">Rui Yang</span>, Yanwei Li, Sili Chen, Jingjia Huang, Yi Lin, Hengshuang Zhao</p>
+            <p class="pub-highlight">Introduces GeoUG, a unified geometric understanding and generation model with a multi-scale metric depth codec and RL-trained adaptive interleaved reasoning, alongside 3DCueBench.</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/pdf/2610.36022" target="_blank" rel="noopener">Paper</a>
+              <a class="action-link" href="https://yangr116.github.io/geoug-project-page/" target="_blank" rel="noopener">Project</a>
+              <a class="action-link" href="https://github.com/hku-sail/GeoUG" target="_blank" rel="noopener">Code</a>
+              <button class="action-link" type="button" data-bibtex-toggle="bib-geoug" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" id="bib-geoug" hidden>
+              <div class="bibtex-bar">
+                <span>BibTeX</span>
+                <button class="bibtex-copy" type="button" data-copy-target="code-geoug">Copy</button>
+              </div>
+              <pre class="bibtex-code" id="code-geoug">@article{yang2026geoug,
+  title={Learning and Reasoning with Geometry: How Generation Helps Spatial Understanding},
+  author={Yang, Rui and Li, Yanwei and Chen, Sili and Huang, Jingjia and Lin, Yi and Zhao, Hengshuang},
+  journal={arXiv preprint arXiv:2610.36022},
+  year={2026}
+}</pre>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Visual Spatial Tuning -->
+        <article class="pub-item" data-category="selected">
+          <div class="pub-venue-col">
+            <span class="venue-badge">ECCV 2026</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2511.05491" target="_blank" rel="noopener">Visual Spatial Tuning</a>
+            </h3>
+            <p class="pub-authors"><span class="me">Rui Yang</span>*, Ziyu Zhu*, Yanwei Li, Jingjia Huang, Shen Yan, Siyuan Zhou, Zhe Liu, Xiangtai Li, Shuangye Li, Wenqian Wang, Yi Lin, Hengshuang Zhao</p>
+            <p class="pub-highlight">A comprehensive framework (VST-P 4.1M, VST-R 135K, SFT &rarr; RL) that equips general VLMs and VLA models with strong visuospatial perception and reasoning without harming general abilities.</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/pdf/2511.05491" target="_blank" rel="noopener">Paper</a>
+              <a class="action-link" href="https://yangr116.github.io/vst_project/" target="_blank" rel="noopener">Project</a>
+              <a class="action-link" href="https://github.com/Yangr116/VST" target="_blank" rel="noopener">Code</a>
+              <span class="star-badge" title="GitHub stars">&#9733; 220+</span>
+              <button class="action-link" type="button" data-bibtex-toggle="bib-vst" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" id="bib-vst" hidden>
+              <div class="bibtex-bar">
+                <span>BibTeX</span>
+                <button class="bibtex-copy" type="button" data-copy-target="code-vst">Copy</button>
+              </div>
+              <pre class="bibtex-code" id="code-vst">@inproceedings{yang2026vst,
+  title={Visual Spatial Tuning},
+  author={Yang, Rui and Zhu, Ziyu and Li, Yanwei and Huang, Jingjia and Yan, Shen and Zhou, Siyuan and Liu, Zhe and Li, Xiangtai and Li, Shuangye and Wang, Wenqian and Lin, Yi and Zhao, Hengshuang},
+  booktitle={European Conference on Computer Vision (ECCV)},
+  year={2026}
+}</pre>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. AlphaGRPO -->
+        <article class="pub-item" data-category="coauthor">
+          <div class="pub-venue-col">
+            <span class="venue-badge">ICML 2026</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2605.12495" target="_blank" rel="noopener">AlphaGRPO: Unlocking Self-Reflective Multimodal Generation in Unified Multimodal Models via Decompositional Verifiable Reward</a>
+            </h3>
+            <p class="pub-authors">Runhui Huang, Jie Wu, <span class="me">Rui Yang</span>, Zhe Liu, Hengshuang Zhao</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/abs/2605.12495" target="_blank" rel="noopener">Paper</a>
+              <a class="action-link" href="https://huangrh99.github.io/AlphaGRPO/" target="_blank" rel="noopener">Project</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. DrivePI -->
+        <article class="pub-item" data-category="coauthor">
+          <div class="pub-venue-col">
+            <span class="venue-badge">CVPR 2026</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2512.12799" target="_blank" rel="noopener">DrivePI: Spatial-aware 4D MLLM for Unified Autonomous Driving Understanding, Perception, Prediction and Planning</a>
+            </h3>
+            <p class="pub-authors">Zhe Liu, Runhui Huang, <span class="me">Rui Yang</span>, Siming Yan, Zining Wang, Lu Hou, Di Lin, Xiang Bai, Hengshuang Zhao</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/abs/2512.12799" target="_blank" rel="noopener">Paper</a>
+              <a class="action-link" href="https://github.com/happinesslz/DrivePI" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. OpenSpatial -->
+        <article class="pub-item" data-category="coauthor">
+          <div class="pub-venue-col">
+            <span class="venue-badge venue-badge--preprint">arXiv 2026</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2604.07296" target="_blank" rel="noopener">OpenSpatial: A Principled Data Engine for Empowering Spatial Intelligence</a>
+            </h3>
+            <p class="pub-authors">Jianhui Liu, Haoze Sun, Wenbo Li, Yanbing Zhang, <span class="me">Rui Yang</span>, Zhiliang Zhu, Yijun Yang, Shenghe Zheng, Nan Jiang, Jiaxiu Jiang, Haoyang Huang, Tien-Tsin Wong, Nan Duan, Xiaojuan Qi</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/abs/2604.07296" target="_blank" rel="noopener">Paper</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. ViGoR-Bench -->
+        <article class="pub-item" data-category="coauthor">
+          <div class="pub-venue-col">
+            <span class="venue-badge venue-badge--preprint">arXiv 2026</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2603.25823" target="_blank" rel="noopener">ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners?</a>
+            </h3>
+            <p class="pub-authors">Haonan Han, Jiancheng Huang, Xiaopeng Sun, Jun-Yan He, <span class="me">Rui Yang</span>, Jie Hu, Xiaojiang Peng, Lin Ma, Xiaoming Wei, Xiu Li</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/abs/2603.25823" target="_blank" rel="noopener">Paper</a>
+              <a class="action-link" href="https://vincenthancoder.github.io/ViGoR-Bench/" target="_blank" rel="noopener">Project</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. HaploVL -->
+        <article class="pub-item" data-category="selected">
+          <div class="pub-venue-col">
+            <span class="venue-badge">ICML 2025</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2503.14694" target="_blank" rel="noopener">HaploVL: A Single-Transformer Baseline for Multi-Modal Understanding</a>
+            </h3>
+            <p class="pub-authors"><span class="me">Rui Yang</span>, Lin Song, Yicheng Xiao, Runhui Huang, Yixiao Ge, Ying Shan, Hengshuang Zhao</p>
+            <p class="pub-highlight">An early-fusion native single-transformer LMM paired with an efficient pre-training recipe that narrows the gap with compositional vision-language models.</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/pdf/2503.14694" target="_blank" rel="noopener">Paper</a>
+              <a class="action-link" href="https://haplo-vl.github.io/" target="_blank" rel="noopener">Project</a>
+              <a class="action-link" href="https://github.com/Tencent/HaploVLM" target="_blank" rel="noopener">Code</a>
+              <button class="action-link" type="button" data-bibtex-toggle="bib-haplovl" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" id="bib-haplovl" hidden>
+              <div class="bibtex-bar">
+                <span>BibTeX</span>
+                <button class="bibtex-copy" type="button" data-copy-target="code-haplovl">Copy</button>
+              </div>
+              <pre class="bibtex-code" id="code-haplovl">@inproceedings{yang2025haplovl,
+  title={HaploVL: A Single-Transformer Baseline for Multi-Modal Understanding},
+  author={Yang, Rui and Song, Lin and Xiao, Yicheng and Huang, Runhui and Ge, Yixiao and Shan, Ying and Zhao, Hengshuang},
+  booktitle={International Conference on Machine Learning (ICML)},
+  year={2025}
+}</pre>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. REPARO -->
+        <article class="pub-item" data-category="coauthor">
+          <div class="pub-venue-col">
+            <span class="venue-badge">ICCV 2025</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2405.18525" target="_blank" rel="noopener">REPARO: Compositional 3D Assets Generation with Differentiable 3D Layout Alignment</a>
+            </h3>
+            <p class="pub-authors">Haonan Han, <span class="me">Rui Yang</span>, Huan Liao, Jiankai Xing, Zunnan Xu, Xiaoming Yu, Junliang Zha, Xiu Li, Wanhua Li</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/abs/2405.18525" target="_blank" rel="noopener">Paper</a>
+              <a class="action-link" href="https://reparo-3d.github.io/" target="_blank" rel="noopener">Project</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9. LoRA-Gen -->
+        <article class="pub-item" data-category="coauthor">
+          <div class="pub-venue-col">
+            <span class="venue-badge">ICML 2025</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2506.11638" target="_blank" rel="noopener">LoRA-Gen: Specializing Large Language Model via Online LoRA Generation</a>
+            </h3>
+            <p class="pub-authors">Yicheng Xiao, Lin Song, <span class="me">Rui Yang</span>, Cheng Cheng, Yixiao Ge, Xiu Li, Ying Shan</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/abs/2506.11638" target="_blank" rel="noopener">Paper</a>
+              <a class="action-link" href="https://proceedings.mlr.press/v267/xiao25e.html" target="_blank" rel="noopener">PMLR</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10. Gamma -->
+        <article class="pub-item" data-category="coauthor">
+          <div class="pub-venue-col">
+            <span class="venue-badge">ACM MM 2025</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2503.06678" target="_blank" rel="noopener">Gamma: Toward Generic Image Assessment with Mixture of Assessment Experts</a>
+            </h3>
+            <p class="pub-authors">Hantao Zhou, <span class="me">Rui Yang</span>, Longxiang Tang, Guanyi Qin, Runze Hu, Xiu Li</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/abs/2503.06678" target="_blank" rel="noopener">Paper</a>
+              <a class="action-link" href="https://github.com/zht8506/Gamma" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 11. HaploOmni -->
+        <article class="pub-item" data-category="coauthor">
+          <div class="pub-venue-col">
+            <span class="venue-badge venue-badge--preprint">arXiv 2025</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2506.02975" target="_blank" rel="noopener">HaploOmni: Unified Single Transformer for Multimodal Video Understanding and Generation</a>
+            </h3>
+            <p class="pub-authors">Yicheng Xiao, Lin Song, <span class="me">Rui Yang</span>, Cheng Cheng, Zunnan Xu, Zhaoyang Zhang, Yixiao Ge, Xiu Li, Ying Shan</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/abs/2506.02975" target="_blank" rel="noopener">Paper</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 12. Mixed-R1 -->
+        <article class="pub-item" data-category="coauthor">
+          <div class="pub-venue-col">
+            <span class="venue-badge venue-badge--preprint">arXiv 2025</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2505.24164" target="_blank" rel="noopener">Mixed-R1: Unified Reward Perspective for Reasoning Capability in Multimodal Large Language Models</a>
+            </h3>
+            <p class="pub-authors">Shilin Xu, Yanwei Li, <span class="me">Rui Yang</span>, Tao Zhang, Yueyi Sun, Wei Chow, Linfeng Li, Hang Song, Qi Xu, Yunhai Tong, Xiangtai Li, Hao Fei</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/abs/2505.24164" target="_blank" rel="noopener">Paper</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 13. BATON -->
+        <article class="pub-item" data-category="coauthor">
+          <div class="pub-venue-col">
+            <span class="venue-badge">IJCAI 2024</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2402.00744" target="_blank" rel="noopener">BATON: Aligning Text-to-Audio Model with Human Preference Feedback</a>
+            </h3>
+            <p class="pub-authors">Huan Liao, Haonan Han, Kai Yang, Tianjiao Du, <span class="me">Rui Yang</span>, Qinmei Xu, Zunnan Xu, Jingquan Liu, Jiasheng Lu, Xiu Li</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/abs/2402.00744" target="_blank" rel="noopener">Paper</a>
+              <a class="action-link" href="https://baton2024.github.io" target="_blank" rel="noopener">Project</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 14. UniHead -->
+        <article class="pub-item" data-category="coauthor">
+          <div class="pub-venue-col">
+            <span class="venue-badge venue-badge--journal">TNNLS 2024</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2309.13242" target="_blank" rel="noopener">UniHead: Unifying Multi-Perception for Detection Heads</a>
+            </h3>
+            <p class="pub-authors">Hantao Zhou, <span class="me">Rui Yang</span>, Yachao Zhang, Haoran Duan, Yawen Huang, Runze Hu, Xiu Li, Yefeng Zheng</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/abs/2309.13242" target="_blank" rel="noopener">Paper</a>
+              <a class="action-link" href="https://github.com/zht8506/UniHead" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 15. UniQA -->
+        <article class="pub-item" data-category="coauthor">
+          <div class="pub-venue-col">
+            <span class="venue-badge venue-badge--preprint">arXiv 2024</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2406.01069" target="_blank" rel="noopener">UniQA: Unified Vision-Language Pre-training for Image Quality and Aesthetic Assessment</a>
+            </h3>
+            <p class="pub-authors">Hantao Zhou, Longxiang Tang, <span class="me">Rui Yang</span>, Guanyi Qin, Yan Zhang, Runze Hu, Xiu Li</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/abs/2406.01069" target="_blank" rel="noopener">Paper</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 16. GPT4Tools -->
+        <article class="pub-item" data-category="selected">
+          <div class="pub-venue-col">
+            <span class="venue-badge">NeurIPS 2023</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2305.18752" target="_blank" rel="noopener">GPT4Tools: Teaching Large Language Model to Use Tools via Self-Instruction</a>
+            </h3>
+            <p class="pub-authors"><span class="me">Rui Yang</span>, Lin Song, Yanwei Li, Sijie Zhao, Yixiao Ge, Xiu Li, Ying Shan</p>
+            <p class="pub-highlight">Empowers open-source LLMs to invoke multimodal tools via self-instruction data generation and LoRA, with strong zero-shot generalization to unseen tools.</p>
+            <div class="pub-actions">
+              <a class="action-link" href="https://arxiv.org/pdf/2305.18752.pdf" target="_blank" rel="noopener">Paper</a>
+              <a class="action-link" href="https://github.com/AILab-CVC/GPT4Tools" target="_blank" rel="noopener">Code</a>
+              <span class="star-badge" title="GitHub stars">&#9733; 700+</span>
+              <button class="action-link" type="button" data-bibtex-toggle="bib-gpt4tools" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box" id="bib-gpt4tools" hidden>
+              <div class="bibtex-bar">
+                <span>BibTeX</span>
+                <button class="bibtex-copy" type="button" data-copy-target="code-gpt4tools">Copy</button>
+              </div>
+              <pre class="bibtex-code" id="code-gpt4tools">@inproceedings{yang2023gpt4tools,
+  title={GPT4Tools: Teaching Large Language Model to Use Tools via Self-instruction},
+  author={Yang, Rui and Song, Lin and Li, Yanwei and Zhao, Sijie and Ge, Yixiao and Li, Xiu and Shan, Ying},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2023}
+}</pre>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-meta">&copy; 2026 Rui Yang &middot; Hong Kong</span>
+    <div class="footer-links">
+      <a href="https://scholar.google.com/citations?user=Bi7e6bIAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://github.com/Yangr116" target="_blank" rel="noopener">GitHub</a>
+      <a href="/blog/">Blog</a>
+      <a href="#about">Top &uarr;</a>
+    </div>
+  </footer>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
